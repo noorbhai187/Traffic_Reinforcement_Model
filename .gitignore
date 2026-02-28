@@ -1,0 +1,7 @@
+sumo_pkg/
+mvp_results*/
+__pycache__/
+*.pyc
+web_app/index.html
+.DS_Store
+train_run.log
